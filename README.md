@@ -46,8 +46,8 @@ as listed.
    e.g. `system-visualization`.
 2. **Upload every file in this folder** to the root of that repository — `index.html`,
    all 8 story pages, the favicon files, `site.webmanifest`, `404.html`, `robots.txt`,
-   `sitemap.xml`, and `og-preview.png`. Keep them all at the repo root (don't nest them
-   in a subfolder) so the relative links resolve correctly.
+   `sitemap.xml`, and `og-preview.png`. Keep the `assets/` folder alongside them so the
+   relative links resolve correctly.
 3. In the repo, go to **Settings → Pages**, and under **Build and deployment** set
    **Source** to `Deploy from a branch`, branch `main` (or `master`), folder `/ (root)`.
    Save.
@@ -100,6 +100,14 @@ python3 -m http.server 8000
 - **Regenerating the social preview image:** `og-preview.png` was generated from a
   matching HTML template at 1200×630 — update the template and re-screenshot it if the
   title, stats, or branding change.
+
+---
+
+## Map boundary sources
+
+- The national outline uses [Survey of India international boundary data (1:16 million)](https://surveyofindia.gov.in/pages/outline-maps-of-india). The site simplifies the outline and samples it at each dot map's display resolution.
+- The State Origins map shows current [Survey of India administrative boundaries](https://surveyofindia.gov.in/pages/administrative-boundary-data-base-abdb-) for every benchmark year, using the [SOI States data release](https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/states).
+- On world maps, adjacent polygons are trimmed where they overlap the Survey of India outline.
 
 ---
 
